@@ -1,0 +1,378 @@
+{
+  "consult_1700000000001": {
+    "patientId": "EHR-11111",
+    "patientName": "Sarah Lee",
+    "issue": "Diabetes initial diagnosis",
+    "date": "2024-03-01",
+    "time": "09:00",
+    "department": "Endocrinology",
+    "startTime": "2024-03-01T09:00:00Z",
+    "consultationId": "consult_1700000000001",
+    "status": "completed",
+    "doctorName": "Dr. Emily Tan",
+    "symptoms": "Excessive thirst and fatigue",
+    "doctorComments": "HbA1c 8.2%, started metformin.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "8.2%",
+        "results_text": "Elevated"
+      }
+    ]
+  },
+  "consult_1705000000001": {
+    "patientId": "EHR-11111",
+    "patientName": "Sarah Lee",
+    "issue": "Diabetes follow-up",
+    "date": "2024-06-01",
+    "time": "09:00",
+    "department": "Endocrinology",
+    "startTime": "2024-06-01T09:00:00Z",
+    "consultationId": "consult_1705000000001",
+    "status": "completed",
+    "doctorName": "Dr. Emily Tan",
+    "symptoms": "Improved thirst, mild fatigue",
+    "doctorComments": "HbA1c 7.5%, continue metformin.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "7.5%",
+        "results_text": "Improved"
+      }
+    ]
+  },
+  "consult_1710000000001": {
+    "patientId": "EHR-11111",
+    "patientName": "Sarah Lee",
+    "issue": "Diabetes follow-up",
+    "date": "2024-09-01",
+    "time": "09:00",
+    "department": "Endocrinology",
+    "startTime": "2024-09-01T09:00:00Z",
+    "consultationId": "consult_1710000000001",
+    "status": "completed",
+    "doctorName": "Dr. Emily Tan",
+    "symptoms": "Stable, no major complaints",
+    "doctorComments": "HbA1c 7.6%, maintain current plan.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "7.6%",
+        "results_text": "Stable"
+      }
+    ]
+  },
+  "consult_1715000000001": {
+    "patientId": "EHR-11111",
+    "patientName": "Sarah Lee",
+    "issue": "Diabetes follow-up",
+    "date": "2024-12-01",
+    "time": "09:00",
+    "department": "Endocrinology",
+    "startTime": "2024-12-01T09:00:00Z",
+    "consultationId": "consult_1715000000001",
+    "status": "completed",
+    "doctorName": "Dr. Emily Tan",
+    "symptoms": "Occasional fatigue",
+    "doctorComments": "HbA1c 7.8%, monitor diet.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "7.8%",
+        "results_text": "Slight increase"
+      }
+    ]
+  },
+  "consult_1700000000002": {
+    "patientId": "EHR-22222",
+    "patientName": "Michael Patel",
+    "issue": "Diabetes initial diagnosis",
+    "date": "2024-04-01",
+    "time": "10:00",
+    "department": "Endocrinology",
+    "startTime": "2024-04-01T10:00:00Z",
+    "consultationId": "consult_1700000000002",
+    "status": "completed",
+    "doctorName": "Dr. Rajesh Kumar",
+    "symptoms": "Frequent urination, numbness in feet",
+    "doctorComments": "HbA1c 9.0%, started metformin and lisinopril.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "1000 mg BID"
+      },
+      {
+        "medication": "Lisinopril",
+        "dosage": "10 mg daily"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "9.0%",
+        "results_text": "Poor control"
+      }
+    ]
+  },
+  "consult_1705000000002": {
+    "patientId": "EHR-22222",
+    "patientName": "Michael Patel",
+    "issue": "Diabetes follow-up",
+    "date": "2024-07-01",
+    "time": "10:00",
+    "department": "Endocrinology",
+    "startTime": "2024-07-01T10:00:00Z",
+    "consultationId": "consult_1705000000002",
+    "status": "completed",
+    "doctorName": "Dr. Rajesh Kumar",
+    "symptoms": "Reduced numbness, stable glucose",
+    "doctorComments": "HbA1c 8.2%, continue meds.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "1000 mg BID"
+      },
+      {
+        "medication": "Lisinopril",
+        "dosage": "10 mg daily"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "8.2%",
+        "results_text": "Improving"
+      }
+    ]
+  },
+  "consult_1710000000002": {
+    "patientId": "EHR-22222",
+    "patientName": "Michael Patel",
+    "issue": "Diabetes follow-up",
+    "date": "2024-10-01",
+    "time": "10:00",
+    "department": "Endocrinology",
+    "startTime": "2024-10-01T10:00:00Z",
+    "consultationId": "consult_1710000000002",
+    "status": "completed",
+    "doctorName": "Dr. Rajesh Kumar",
+    "symptoms": "Mild fatigue",
+    "doctorComments": "HbA1c 8.0%, stable.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "1000 mg BID"
+      },
+      {
+        "medication": "Lisinopril",
+        "dosage": "10 mg daily"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "8.0%",
+        "results_text": "Stable"
+      }
+    ]
+  },
+  "consult_1715000000002": {
+    "patientId": "EHR-22222",
+    "patientName": "Michael Patel",
+    "issue": "Diabetes follow-up",
+    "date": "2024-12-01",
+    "time": "10:00",
+    "department": "Endocrinology",
+    "startTime": "2024-12-01T10:00:00Z",
+    "consultationId": "consult_1715000000002",
+    "status": "completed",
+    "doctorName": "Dr. Rajesh Kumar",
+    "symptoms": "Occasional numbness",
+    "doctorComments": "HbA1c 8.1%, check feet regularly.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "1000 mg BID"
+      },
+      {
+        "medication": "Lisinopril",
+        "dosage": "10 mg daily"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "8.1%",
+        "results_text": "Slight increase"
+      }
+    ]
+  },
+  "consult_1700000000003": {
+    "patientId": "EHR-33333",
+    "patientName": "Linda Chen",
+    "issue": "Diabetes initial diagnosis",
+    "date": "2024-05-01",
+    "time": "14:00",
+    "department": "Endocrinology",
+    "startTime": "2024-05-01T14:00:00Z",
+    "consultationId": "consult_1700000000003",
+    "status": "completed",
+    "doctorName": "Dr. Susan Wong",
+    "symptoms": "Thirst, weight loss",
+    "doctorComments": "HbA1c 7.9%, started metformin.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "7.9%",
+        "results_text": "Elevated"
+      }
+    ]
+  },
+  "consult_1705000000003": {
+    "patientId": "EHR-33333",
+    "patientName": "Linda Chen",
+    "issue": "Diabetes follow-up",
+    "date": "2024-08-01",
+    "time": "14:00",
+    "department": "Endocrinology",
+    "startTime": "2024-08-01T14:00:00Z",
+    "consultationId": "consult_1705000000003",
+    "status": "completed",
+    "doctorName": "Dr. Susan Wong",
+    "symptoms": "Stable, no thirst",
+    "doctorComments": "HbA1c 7.2%, continue metformin.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "7.2%",
+        "results_text": "Improved"
+      }
+    ]
+  },
+  "consult_1710000000003": {
+    "patientId": "EHR-33333",
+    "patientName": "Linda Chen",
+    "issue": "Diabetes follow-up",
+    "date": "2024-11-01",
+    "time": "14:00",
+    "department": "Endocrinology",
+    "startTime": "2024-11-01T14:00:00Z",
+    "consultationId": "consult_1710000000003",
+    "status": "completed",
+    "doctorName": "Dr. Susan Wong",
+    "symptoms": "Mild fatigue",
+    "doctorComments": "HbA1c 7.3%, maintain plan.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "7.3%",
+        "results_text": "Stable"
+      }
+    ]
+  },
+  "consult_1715000000003": {
+    "patientId": "EHR-33333",
+    "patientName": "Linda Chen",
+    "issue": "Diabetes follow-up",
+    "date": "2024-12-01",
+    "time": "14:00",
+    "department": "Endocrinology",
+    "startTime": "2024-12-01T14:00:00Z",
+    "consultationId": "consult_1715000000003",
+    "status": "completed",
+    "doctorName": "Dr. Susan Wong",
+    "symptoms": "No major issues",
+    "doctorComments": "HbA1c 7.4%, good control.",
+    "prescription": [
+      {
+        "medication": "Metformin",
+        "dosage": "500 mg BID"
+      }
+    ],
+    "tests": [
+      {
+        "test": "HbA1c",
+        "result": "7.4%",
+        "results_text": "Stable"
+      }
+    ]
+  },
+  "consult_1743145034691": {
+    "patientId": "EHR-11111",
+    "patientName": "Sarah Lee",
+    "issue": "Diabetes follow-up",
+    "date": "2025-03-28",
+    "time": "09:00",
+    "department": "Endocrinology",
+    "startTime": "2025-03-28T06:57:14.691Z",
+    "consultationId": "consult_1743145034691",
+    "status": "completed",
+    "doctorName": "Unknown"
+  },
+  "consult_1743148335593": {
+    "patientId": "EHR-22222",
+    "patientName": "Michael Patel",
+    "issue": "Diabetes follow-up",
+    "date": "2025-03-28",
+    "time": "10:30",
+    "department": "Endocrinology",
+    "startTime": "2025-03-28T07:52:15.593Z",
+    "consultationId": "consult_1743148335593",
+    "status": "completed",
+    "doctorName": "Unknown"
+  },
+  "consult_1743254030394": {
+    "patientId": "EHR-24680",
+    "patientName": "Peter Jones",
+    "issue": "Persistent cough",
+    "date": "2025-03-25",
+    "time": "15:00",
+    "department": "General Medicine",
+    "startTime": "2025-03-29T13:13:50.394Z",
+    "consultationId": "consult_1743254030394",
+    "status": "completed",
+    "doctorName": "Unknown"
+  }
+}

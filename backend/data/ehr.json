@@ -1,0 +1,276 @@
+{
+    "EHR-12345": {
+      "patient": {
+        "id": "EHR-12345",
+        "demographics": {
+          "age": 45,
+          "gender": "Female",
+          "ethnicity": "Not Specified",
+          "admission_date": "2025-03-25",
+          "discharge_date": null,
+          "encounter_type": "Outpatient"
+        }
+      },
+      "clinical_notes": [
+        {
+          "timestamp": "2025-03-25T09:15:00Z",
+          "provider": "Dr. J. Smith",
+          "type": "Progress Note",
+          "content": {
+            "chief_complaint": "Pt c/o fatigue and intermittent fever x 1 wk.",
+            "history_of_present_illness": "45 y/o F with no significant PMH presents reporting fatigue and low-grade fever (max 100.4°F) for 7 days. Symptoms worse in evenings, no cough or SOB. Denies travel or sick contacts. Takes ibuprofen PRN with mild relief.",
+            "past_medical_history": "None reported.",
+            "social_history": "Non-smoker, occasional alcohol, works as teacher.",
+            "physical_exam": "T 99.8°F, BP 118/76 mmHg, HR 72 bpm, RR 16/min, SpO2 98% RA. General: alert, no distress. HEENT: normocephalic, no lymphadenopathy. Lungs: CTA bilat. Heart: RRR, no murmurs. Abd: soft, NT, no organomegaly.",
+            "assessment_plan": "Likely viral syndrome. Order CBC, CMP, and CRP to r/o infection. Rx rest, fluids, and ibuprofen 400 mg q6h PRN. F/u in 3 days if no improvement."
+          }
+        }
+      ],
+      "vital_signs": [
+        {
+          "timestamp": "2025-03-25T09:20:00Z",
+          "blood_pressure": "118/76 mmHg",
+          "heart_rate": 72,
+          "respiratory_rate": 16,
+          "temperature": 99.8,
+          "oxygen_saturation": "98%"
+        }
+      ],
+      "laboratory_results": [
+        {
+          "test_name": "CBC",
+          "timestamp": "2025-03-25T10:00:00Z",
+          "results": {
+            "WBC": "6.2 K/uL (4.0-11.0)",
+            "Hemoglobin": "13.5 g/dL (12.0-16.0)",
+            "Platelets": "250 K/uL (150-450)"
+          }
+        },
+        {
+          "test_name": "CRP",
+          "timestamp": "2025-03-25T10:00:00Z",
+          "results": {
+            "C-Reactive Protein": "8 mg/L (<10)"
+          }
+        }
+      ],
+      "medications": [
+        {
+          "name": "Ibuprofen",
+          "dose": "400 mg",
+          "route": "Oral",
+          "frequency": "Every 6 hours as needed",
+          "status": "Active",
+          "start_date": "2025-03-25"
+        }
+      ],
+      "diagnoses": [
+        {
+          "code": "R53.83",
+          "system": "ICD-10",
+          "description": "Other fatigue",
+          "status": "Active"
+        },
+        {
+          "code": "R50.9",
+          "system": "ICD-10",
+          "description": "Fever, unspecified",
+          "status": "Active"
+        }
+      ],
+      "allergies": [
+        {
+          "allergen": "None reported",
+          "reaction": "N/A"
+        }
+      ],
+      "procedures": [],
+      "metadata": {
+        "last_updated": "2025-03-25T10:30:00Z",
+        "facility": "Anon Clinic"
+      }
+    },
+    "EHR-12345": {
+    "patient": {
+      "demographics": {
+        "name": "John Doe",
+        "age": 45,
+        "gender": "Male",
+        "weight": "82",
+        "rangeOfMotion": "Normal",
+        "xrayResults": "No fractures detected"
+      }
+    },
+    "clinical_notes": [],
+    "vital_signs": [],
+    "laboratory_results": [],
+    "medications": [],
+    "diagnoses": [],
+    "allergies": [],
+    "procedures": [],
+    "metadata": {
+      "created_at": "2025-03-01T10:00:00Z",
+      "last_updated": "2025-03-01T10:00:00Z"
+    }
+  },
+  "EHR-67890": {
+    "patient": {
+      "demographics": {
+        "name": "Jane Smith",
+        "age": 32,
+        "gender": "Female",
+        "weight": "65",
+        "rangeOfMotion": "Limited due to headache",
+        "xrayResults": "Normal brain scan"
+      }
+    },
+    "clinical_notes": [],
+    "vital_signs": [],
+    "laboratory_results": [],
+    "medications": [],
+    "diagnoses": [],
+    "allergies": [],
+    "procedures": [],
+    "metadata": {
+      "created_at": "2025-03-01T14:00:00Z",
+      "last_updated": "2025-03-01T14:00:00Z"
+    }
+  },
+  "EHR-24680": {
+    "patient": {
+      "demographics": {
+        "name": "Peter Jones",
+        "age": 50,
+        "gender": "Male",
+        "weight": "78",
+        "rangeOfMotion": "Normal",
+        "xrayResults": "Chest X-ray shows mild congestion"
+      }
+    },
+    "clinical_notes": [],
+    "vital_signs": [],
+    "laboratory_results": [],
+    "medications": [],
+    "diagnoses": [],
+    "allergies": [],
+    "procedures": [],
+    "metadata": {
+      "created_at": "2025-03-01T15:00:00Z",
+      "last_updated": "2025-03-01T15:00:00Z"
+    }
+  },
+  "EHR-11111": {
+    "patient": {
+      "demographics": {
+        "name": "Sarah Lee",
+        "age": 58,
+        "gender": "Female",
+        "weight": "72",
+        "rangeOfMotion": "Normal",
+        "xrayResults": "No abnormalities",
+        "admission_date": "2024-03-01",
+        "discharge_date": null,
+        "encounter_type": "Outpatient"
+      }
+    },
+    "clinical_notes": [
+      {
+        "timestamp": "2024-12-01T10:00:00Z",
+        "provider": "Dr. Emily Tan",
+        "type": "Diabetes Follow-Up",
+        "content": {
+          "chief_complaint": "Fatigue and thirst",
+          "assessment_plan": "HbA1c 7.8%, adjust metformin dose."
+        }
+      }
+    ],
+    "vital_signs": [],
+    "laboratory_results": [
+      {
+        "test_name": "HbA1c",
+        "timestamp": "2024-12-01T10:30:00Z",
+        "results": { "HbA1c": "7.8% (4.0-6.0)" }
+      }
+    ],
+    "medications": [
+      {
+        "name": "Metformin",
+        "dose": "500 mg",
+        "frequency": "Twice daily",
+        "status": "Active",
+        "start_date": "2024-03-01"
+      }
+    ],
+    "diagnoses": [
+      {
+        "code": "E11.9",
+        "system": "ICD-10",
+        "description": "Type 2 Diabetes Mellitus",
+        "status": "Active"
+      }
+    ],
+    "allergies": [],
+    "procedures": [],
+    "metadata": { "last_updated": "2024-12-01T11:00:00Z", "facility": "Narayana Clinic" }
+  },
+  "EHR-22222": {
+    "patient": {
+      "demographics": {
+        "name": "Michael Patel",
+        "age": 62,
+        "gender": "Male",
+        "weight": "88",
+        "rangeOfMotion": "Limited in feet",
+        "xrayResults": "Normal",
+        "admission_date": "2024-04-01",
+        "discharge_date": null,
+        "encounter_type": "Outpatient"
+      }
+    },
+    "clinical_notes": [],
+    "vital_signs": [],
+    "laboratory_results": [],
+    "medications": [],
+    "diagnoses": [
+      {
+        "code": "E11.9",
+        "system": "ICD-10",
+        "description": "Type 2 Diabetes Mellitus",
+        "status": "Active"
+      }
+    ],
+    "allergies": [],
+    "procedures": [],
+    "metadata": { "last_updated": "2024-12-01T14:00:00Z", "facility": "Narayana Clinic" }
+  },
+  "EHR-33333": {
+    "patient": {
+      "demographics": {
+        "name": "Linda Chen",
+        "age": 45,
+        "gender": "Female",
+        "weight": "65",
+        "rangeOfMotion": "Normal",
+        "xrayResults": "No abnormalities",
+        "admission_date": "2024-05-01",
+        "discharge_date": null,
+        "encounter_type": "Outpatient"
+      }
+    },
+    "clinical_notes": [],
+    "vital_signs": [],
+    "laboratory_results": [],
+    "medications": [],
+    "diagnoses": [
+      {
+        "code": "E11.9",
+        "system": "ICD-10",
+        "description": "Type 2 Diabetes Mellitus",
+        "status": "Active"
+      }
+    ],
+    "allergies": [],
+    "procedures": [],
+    "metadata": { "last_updated": "2024-12-01T15:00:00Z", "facility": "Narayana Clinic" }
+  }
+  }

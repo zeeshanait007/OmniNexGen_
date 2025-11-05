@@ -1,0 +1,1400 @@
+/* src/components/Healthcare/Healthcare.module.css */
+
+/* General Styles */
+.healthcareSection {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 1400px; /* Expanded for less white space */
+    margin: 15px auto;
+    box-sizing: border-box;
+}
+
+.sectionTitle {
+    font-size: 32px;
+    color: #3f51b5;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.subTitle {
+    font-size: 22px;
+    color: #3f51b5;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Sidebar (Available for Appointment and Consultation Pages) */
+.clinicalSummaryWrapper {
+    display: flex;
+    min-height: calc(100vh - 64px);
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.clinicalSidebar {
+    width: 80px;
+    background-color: #f5f5fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: 1px solid #ddd;
+    position: fixed;
+    top: 64px;
+    bottom: 0;
+    left: 10px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s;
+}
+
+.sidebarNav {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.sidebarNav li {
+    margin: 10px 0;
+}
+
+.sidebarLink {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 10px;
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+.sidebarLink .material-icons {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.sidebarLink:hover {
+    background-color: #e0e0eb;
+    color: #3f51b5;
+    transform: scale(1.05);
+}
+
+.sidebarLink.active {
+    background-color: #3f51b5;
+    color: white;
+}
+
+.sidebarLink.active .material-icons {
+    color: white;
+}
+
+.clinicalSummaryContent {
+    flex: 1;
+    margin-left: 90px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    min-height: calc(100vh - 64px);
+    box-sizing: border-box;
+    width: calc(100% - 90px);
+}
+
+/* Use Case Tiles (Only Clinical Summary) */
+.useCaseTiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+.useCaseTile {
+    background: linear-gradient(135deg, #f5f5fa 0%, #e8eaf6 100%);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.useCaseTile:hover {
+    transform: translateY(-5px) rotate(2deg);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.useCaseTile::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(63, 81, 181, 0.05);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.useCaseTile:hover::before {
+    opacity: 1;
+}
+
+.useCaseTileIcon {
+    font-size: 36px;
+    color: #3f51b5;
+    margin-bottom: 15px;
+}
+
+.useCaseTile h4 {
+    font-size: 1.4em;
+    color: #3f51b5;
+    margin: 0 0 10px;
+    font-weight: 600;
+}
+
+.useCaseTile p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Appointment Page Styles */
+.appointmentContainer {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+}
+
+.calendarSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.datePicker {
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 220px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.datePicker:focus {
+    border-color: #3f51b5;
+    box-shadow: 0 0 5px rgba(63, 81, 181, 0.3);
+    outline: none;
+}
+
+.appointmentList {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.appointmentItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #f5f5fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.appointmentItem:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.startConsultationBtn {
+    padding: 12px 25px;
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.startConsultationBtn:hover {
+    background-color: #1976d2;
+    transform: translateY(-2px);
+}
+
+/* Consultation Page Styles */
+.consultationContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: stretch;
+}
+
+.patientDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.detailGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.detailLabel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detailLabel span {
+    font-size: 14px;
+    color: #555;
+    font-weight: 500;
+}
+
+.inputField {
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.inputField:focus {
+    border-color: #3f51b5;
+    box-shadow: 0 0 5px rgba(63, 81, 181, 0.3);
+    outline: none;
+}
+
+.inputField:disabled {
+    background-color: #f0f0f0;
+    color: #777;
+}
+
+.enhancedTextarea {
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    min-height: 120px;
+    resize: vertical;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.enhancedTextarea:focus {
+    border-color: #3f51b5;
+    box-shadow: 0 0 5px rgba(63, 81, 181, 0.3);
+    outline: none;
+}
+
+.inputWithVoice {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.voiceBtn {
+    padding: 12px;
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.voiceBtn:hover {
+    background-color: #d0d0d0;
+    transform: scale(1.1);
+}
+
+.voiceBtn.listening {
+    background-color: #3f51b5;
+}
+
+.voiceBtn .material-icons {
+    font-size: 24px;
+    color: #666;
+}
+
+.voiceBtn.listening .material-icons {
+    color: white;
+}
+
+.prescriptionSection, .summarySection {
+    padding: 25px;
+    background-color: #f5f5fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.prescriptionForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+}
+
+.medicationList {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.medicationItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: #e0e0eb;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    transition: background-color 0.3s;
+}
+
+.medicationItem:hover {
+    background-color: #d5d5e0;
+}
+
+.removeMedicationBtn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.removeMedicationBtn:hover {
+    background-color: #d32f2f;
+    transform: scale(1.1);
+}
+
+.addMedicationBtn, .generateSummaryBtn, .saveConsultationBtn{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.addMedicationBtn {
+    background-color: #3f51b5;
+    color: white;
+}
+
+.addMedicationBtn:hover {
+    background-color: #303f9f;
+    transform: translateY(-2px);
+}
+
+.generateSummaryBtn {
+    background-color: #3f51b5;
+    color: white;
+}
+
+.generateSummaryBtn:hover {
+    background-color: #303f9f;
+    transform: translateY(-2px);
+}
+
+.saveConsultationBtn {
+    background-color: #4caf50;
+    color: white;
+}
+
+.saveConsultationBtn:hover {
+    background-color: #388e3c;
+    transform: translateY(-2px);
+}
+
+.editPatientBtn {
+    background-color: #ff9800;
+    color: white;
+}
+
+.editPatientBtn:hover {
+    background-color: #f57c00;
+    transform: translateY(-2px);
+}
+
+.savePatientBtn {
+    background-color: #4caf50;
+    color: white;
+}
+
+.savePatientBtn:hover {
+    background-color: #388e3c;
+    transform: translateY(-2px);
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.summaryOutput {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.summaryOutput h4 {
+    font-size: 18px;
+    color: #3f51b5;
+    margin-bottom: 10px;
+}
+
+.summaryOutput pre {
+    white-space: pre-wrap;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.loadingState {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #666;
+}
+
+.errorState {
+    font-size: 18px;
+    color: #f44336;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .appointmentContainer, .consultationContainer {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+
+    .clinicalSummaryWrapper {
+        flex-direction: column;
+    }
+
+    .clinicalSidebar {
+        width: 100%;
+        height: 60px;
+        flex-direction: row;
+        justify-content: space-around;
+        top: auto;
+        bottom: 0;
+        left: 0;
+        border-right: none;
+        border-top: 1px solid #ddd;
+    }
+
+    .sidebarNav {
+        display: flex;
+        margin-top: 0;
+        width: auto;
+    }
+
+    .sidebarLink {
+        padding: 10px;
+    }
+
+    .clinicalSummaryContent {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .useCaseTiles {
+        grid-template-columns: 1fr;
+        padding: 5px;
+    }
+
+    .prescriptionForm {
+        grid-template-columns: 1fr;
+    }
+
+    .healthcareSection {
+        padding: 20px;
+    }
+
+    .sectionTitle {
+        font-size: 28px;
+    }
+
+    .subTitle {
+        font-size: 20px;
+    }
+
+    .appointmentItem {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .startConsultationBtn {
+        width: 100%;
+        max-width: 200px;
+    }
+}
+
+/* Tests Section */
+.testsSection {
+    padding: 25px;
+    background-color: #f5f5fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.testsForm {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+    align-items: end;
+}
+
+.testsList {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.testItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: #e0e0eb;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    transition: background-color 0.3s;
+}
+
+.testItem:hover {
+    background-color: #d5d5e0;
+}
+
+.removeTestBtn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.removeTestBtn:hover {
+    background-color: #d32f2f;
+    transform: scale(1.1);
+}
+
+.addTestBtn {
+    padding: 12px 25px;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.addTestBtn:hover {
+    background-color: #303f9f;
+    transform: translateY(-2px);
+}
+
+.testSuggestions {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.suggestionBtn {
+    margin-left: 10px;
+    padding: 8px 15px;
+    background-color: #e0e0eb;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #3f51b5;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.suggestionBtn:hover {
+    background-color: #d5d5e0;
+    transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .testsForm {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Appointment Page */
+.resumeConsultationBtn {
+    padding: 12px 25px;
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.resumeConsultationBtn:hover {
+    background-color: #f57c00;
+    transform: translateY(-2px);
+}
+
+/* Consultation Page - Test Item Adjustments */
+.testItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    background-color: #e0e0eb;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
+    transition: background-color 0.3s;
+}
+
+.testItem > div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.testItem select, .testItem input {
+    margin-left: 10px;
+    width: auto;
+    min-width: 100px;
+}
+
+/* src/components/Healthcare/Healthcare.module.css */
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.closeModalBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #333;
+}
+
+.pdfViewer {
+    width: 100%;
+    height: 500px;
+    overflow: auto;
+}
+
+.pdfViewer canvas {
+    width: 100% !important;
+    height: auto !important;
+}
+
+.endConsultationBtn {
+    background-color: #dc3545; /* Red color for "End Consultation" */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.endConsultationBtn:hover {
+    background-color: #c82333;
+}
+
+.viewConsultationBtn {
+    background-color: #28a745; /* Green color for "View" */
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px; /* Add some spacing */
+}
+
+.viewConsultationBtn:hover {
+    background-color: #218838;
+}
+
+  
+/* Healthcare.module.css */
+
+.appointmentContainer {
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    position: relative; /* For absolute positioning of the calendar */
+  }
+  
+  /* Style appointmentsContent to properly position sections horizontally */
+  .appointmentsContent {
+      display: flex;           /* Use flexbox for horizontal arrangement */
+      justify-content: space-between; /* Distribute space evenly */
+      margin-top: 20px;       /* Add some space between calendar and sections */
+  }
+  
+  .upcomingAppointmentsSection,
+  .completedConsultationsSection {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    width: 48%;  /* Adjust width to leave some space between the sections */
+    box-sizing: border-box; /* Include padding and border in the element's total width */
+  }
+  
+  .appointmentItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .appointmentItem:last-child {
+    border-bottom: none;
+  }
+  
+  .subTitle {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #333;
+  }
+  
+  /* Calendar Section */
+  .calendarSection {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;    /* Ensure calendar is above other elements */
+    /* Remove margin-bottom, the calendar is not below other elements anymore */
+  }
+
+
+  /* Healthcare.module.css */
+
+/* General Styling */
+.labUploadSection {
+    background-color: #f8f9fa; /* Light gray background */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.detailLabel span {
+    font-weight: 500;
+    color: #495057;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.uploadBtn {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.uploadBtn:hover {
+    background-color: #218838;
+}
+
+.successMessage {
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.errorMessage {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+/* Consultation Selection */
+.selectConsultation {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 14px;
+    appearance: none; /* Remove default arrow in some browsers */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='5' viewBox='0 0 4 5'%3E%3Cpath fill='%23343a40' d='M2 0L0 2h4zm0 5L0 3h4z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right .75rem center;
+    background-size: 8px 10px;
+}
+
+/* Patient Details */
+.patientInfoCard {
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 15px;
+    background-color: white;
+}
+
+.patientInfoTitle {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #343a40;
+}
+
+/* Required Fields */
+.required::after {
+    content: " *";
+    color: red;
+}
+
+/* Give the select a larger width */
+.testsForm .inputField {
+    width: 80%;
+}
+
+/* Healthcare.module.css */
+
+/* AI Suggestions Section */
+.aiSuggestionsSection {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.aiSuggestionsSection h4 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.aiSuggestionsSection ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.aiSuggestionsSection li {
+    margin-bottom: 5px;
+}
+
+/* Treatment History Section */
+.treatmentHistorySection {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.treatmentHistorySection h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.treatmentHistorySection ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.treatmentHistorySection li {
+    margin-bottom: 5px;
+}
+
+/* Summary Template Styles */
+.summaryTemplate {
+    font-family: Arial, sans-serif;
+    width: 100%;
+    padding: 20px;
+    background: #fff;
+    color: #333;
+    line-height: 1.5;
+}
+
+.summaryHeader {
+    text-align: center;
+    background: #0056b3;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px 5px 0 0;
+}
+
+.summaryHeader h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.summaryHeader p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.summaryPatientInfo {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.summaryPatientInfo h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+    color: #0056b3;
+}
+
+.summaryPatientInfo p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.summarySection {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.summarySection h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+    color: #0056b3;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 5px;
+}
+
+.summarySection p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.summarySection ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 5px 0;
+}
+
+.summarySection li {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.summaryFooter {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.offScreenTemplate {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+    width: 794px; /* Approximate width for letter size in pixels */
+    height: auto;
+}
+
+/* Ensure existing styles like .summaryOutput still work */
+.summaryOutput {
+    margin-top: 10px;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+
+/* Modal Styles */
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.modalContent h2 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+.modalButtons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.closeModalBtn {
+    background: #ccc;
+    color: #333;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.closeModalBtn:hover {
+    background: #aaa;
+}
+
+/* Suggestion Styles */
+.nextStepsSection {
+    margin-top: 20px;
+}
+
+.suggestionText {
+    display: inline-block;
+    margin: 0 10px 5px 0;
+    padding: 5px 10px;
+    background: #e9f5ff;
+    border-radius: 5px;
+    color: #0056b3;
+}
+
+/* Ensure existing suggestionBtn styles work for medications */
+.suggestionBtn {
+    background: #e9f5ff;
+    color: #0056b3;
+    border: none;
+    padding: 5px 10px;
+    margin: 0 5px 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.suggestionBtn:hover {
+    background: #cce5ff;
+}
+
+.qaSection {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f5f5fa;
+    border-radius: 10px;
+  }
+  
+.qaInputWrapper {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    margin-top: 15px;
+  }
+  
+  .qaItem {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+  }
+
+  .generateQaBtn {
+    padding: 10px 20px;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+
+  .generateQaBtn:hover {
+    background-color: #303f9f;
+    transform: translateY(-2px);
+  }
+  
+  .addAnswerBtn {
+    padding: 8px 16px;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    align-self: flex-end;
+  }
+  
+  .addAnswerBtn:hover {
+    background-color: #303f9f;
+    transform: translateY(-2px);
+  }
+
+  .qaItem strong {
+    color: #3f51b5;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  /* AI Insights Card */
+.aiInsightsCard {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.aiList {
+    list-style-type: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.aiItem {
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.noInsights {
+    color: #666;
+    font-style: italic;
+    margin: 10px 0 0;
+}
+
+/* Q&A Accordion */
+.qaSection {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f5f5fa;
+    border-radius: 10px;
+}
+
+.qaAccordion {
+    margin-top: 10px;
+}
+
+.qaItem {
+  margin-bottom: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.qaHeader {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #ffffff;
+    border: none;
+    text-align: left;
+    font-weight: 600;
+    color: #3f51b5;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s;
+  }
+  
+  .qaHeader:hover {
+    background-color: #f0f2f5;
+  }
+  
+  .qaToggle {
+    font-size: 16px;
+    color: #3f51b5;
+  }
+  
+  .qaContent {
+    padding: 12px;
+    background-color: #fafafa;
+    border-top: 1px solid #e0e0e0;
+    font-size: 14px;
+    color: #333;
+  }
+
+.qaContent p {
+    margin: 0;
+    color: #333;
+    font-size: 14px;
+}
+
+.medicationItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.medicationItem span {
+    font-size: 14px;
+    color: #333;
+}
+
+.suggestionBtn {
+    margin: 0 5px;
+    padding: 5px 10px;
+    background-color: #e8f0fe;
+    border: 1px solid #3f51b5;
+    border-radius: 5px;
+    color: #3f51b5;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.suggestionBtn:hover {
+    background-color: #d0e0fc;
+}
+
+/* Q&A Suggestions */
+.qaSuggestions {
+    margin-bottom: 20px;
+  }
+  
+  .suggestionTitle {
+    font-size: 16px;
+    color: #3f51b5;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .suggestionList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .suggestionBtn {
+    padding: 8px 16px;
+    background-color: #f5f5fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px; /* Rounded corners like in the screenshot */
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s, transform 0.2s;
+  }
+  
+  .suggestionBtn:hover {
+    background-color: #e0e0eb;
+    border-color: #3f51b5;
+    transform: translateY(-2px);
+  }
+  
+  .suggestionBtnActive {
+    background-color: #3f51b5;
+    color: white;
+    border-color: #3f51b5;
+  }
+  
+  .suggestionBtnActive:hover {
+    background-color: #303f9f;
+    transform: translateY(-2px);
+  }

@@ -1,0 +1,131 @@
+.carouselContainer {
+    width: 100%;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.carousel {
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+}
+
+.carouselTrack {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: 100%;
+}
+
+.sectorTile {
+    min-width: 250px;
+    height: 200px;
+    background: #f0f0f5;
+    margin: 0 5px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.sectorTile:focus {
+    outline: 2px solid #6a6ab0;
+}
+
+.sectorTile h3 {
+    font-size: 18px;
+    color: #2d2d44;
+    margin: 10px 0;
+}
+
+.sectorTile p {
+    font-size: 14px;
+    color: #4a4a8a;
+    margin: 0;
+}
+
+.sectorTile:hover,
+.sectorTile:focus {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.comingSoon {
+    opacity: 0.7;
+    position: relative;
+}
+
+.comingSoonBadge {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #6a6ab0;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.carouselArrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #6a6ab0;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 50%;
+    z-index: 10;
+    transition: background 0.3s;
+}
+
+.carouselArrow:disabled {
+    background: #d1d1e0;
+    cursor: not-allowed;
+}
+
+.leftArrow {
+    left: 10px;
+}
+
+.rightArrow {
+    right: 10px;
+}
+
+.carouselDots {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background: #d1d1e0;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.dot.active {
+    background: #6a6ab0;
+}
+
+.dot:focus {
+    outline: 2px solid #6a6ab0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sectorTile {
+        min-width: 180px;
+        height: 150px;
+    }
+}
